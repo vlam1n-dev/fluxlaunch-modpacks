@@ -1,0 +1,11 @@
+{
+    "version":  "0.1.0",
+    "notes":  "Первый релиз FluxLaunch: автоматическая установка и обновление сборок, улучшенный интерфейс и высокая производительность.",
+    "pub_date":  "2026-12-06T12:40:16Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QjRBNkZmSFFhb25CSGc4cU8rR0R6TzkyN3VCMERUZEpZR1dES1VqSE9KZlZ1OGJ2cEhuMks2MzI3VVNPUVVhTlVMcHVicmNVb1czbEE2MjI5UmhxdWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYwNzk1CWZpbGU6Rmx1eExhdW5jaF8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKK0RFblUxVGJvTjUzWXlLQitmQS80MHVHdmk3WDB1ek9aL3BZS3gxcTJUcnI4R1lKRERzUzZRVmxpZi9Icm5ra2hzOHVBWUUxL20wMkcrSVRoZm1IQWc9PQo=",
+                                             "url":  "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.1.0/FluxLaunch_0.1.0_x64-setup.exe"
+                                         }
+                  }
+}

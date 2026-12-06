@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-06T12:40:00Z",
+  "modpacks": [
+    {
+      "id": "vanilla-survival",
+      "name": "ВАНИЛЬНОЕ ВЫЖИВАНИЕ",
+      "subtitle": "Реалистичный кооператив · 26.2",
+      "description": "Сбалансированная бесплатная сборка для уютного выживания с друзьями: фотореалистичная графика, плавные анимации, физика блоков, живые деревни, смена времён года и голосовой чат.",
+      "version": "1.0.0",
+      "minecraftVersion": "26.2",
+      "fabricLoaderVersion": "0.20.1",
+      "free": true,
+      "badge": "БЕСПЛАТНО",
+      "model3d": "grass_block",
+      "accentTint": "#4A7C59",
+      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/vanilla-survival-v1.0.0/vanilla-survival-1.0.0.pack",
+      "packSha256": "38d7acba378735af8f4cfcd5600d1c6ba02a314cad96f15d2e23c77e73c7371c",
+      "packSizeBytes": 407160038,
+      "recommendedRamMb": 5120,
+      "stats": {
+        "mods": 91,
+        "resourcepacks": 22,
+        "shaderpacks": 11
+      },
+      "releaseNotes": [
+        "Актуальная версия Minecraft 26.2 с высокой стабильностью FPS",
+        "Фотореалистичные текстуры Patrix 32x и 11 готовых пресетов шейдеров",
+        "Живые деревни, 4 времени года, реалистичная кулинария и голосовой чат"
+      ],
+      "updatedAt": "2026-12-06T12:40:00Z"
+    }
+  ]
+}
