@@ -1,10 +1,10 @@
 {
     "version":  "0.1.0",
-    "notes":  "FluxLaunch 0.1.0: стабильный запуск сборок, автоматическая установка и обновление.",
-    "pub_date":  "2026-12-06T13:01:36Z",
+    "notes":  "FluxLaunch 0.1.0: улучшенная поддержка шейдеров, точный статус запуска и стабильная остановка игры.",
+    "pub_date":  "2026-12-06T13:20:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QjBOUFdzcFdON01SSmJHNm5Va1J4YUZDMEJDRVlYK013UHkxYTRBYlJucDdJMHluRWdvUjVuWUdFOExWbW05Y2dqbnVYeFVET0FtVVdwWmRibVZJOFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYyMDgxCWZpbGU6Rmx1eExhdW5jaF8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKTjR4WFMvbHcxeUdKTytaS0JyMFVZREhXNzZYd1NZbmNHMFFzOGh6ZE5zV20xVEVwVHdMSnZ6clhOcVJ6cUFjUy9CTVFiSE9VZGFmTGoxbWYrL1hFQ0E9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QjBMVk5HZjExaS83cXlpbVpEblovZ3RXT3dUMi9Dd2lnYmp1RzJqM2hpaWw5SUlscGhCOVZLNkFBUlJjeEk1bW1WOEdhLzRvTzJVZFFCMFBRenA4cmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYzMTg0CWZpbGU6Rmx1eExhdW5jaF8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKNmsrY25ZYzQvbytTZzFZNTI4eTFWNzdwQUM5dVBVZXNnYnBVS0taRkVuWGFkUVVLbWlnMWhOSElPY2Mxc0VKejBON01WK0s1TlVadHlHU0JqaStJRFE9PQo=",
                                              "url":  "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.1.0/FluxLaunch_0.1.0_x64-setup.exe"
                                          }
                   }
