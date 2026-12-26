@@ -1,10 +1,10 @@
 {
     "version":  "0.1.0",
-    "notes":  "FluxLaunch 0.1.0: улучшенная поддержка шейдеров, точный статус запуска и стабильная остановка игры.",
-    "pub_date":  "2026-12-06T13:20:02Z",
+    "notes":  "FluxLaunch 0.1.0: поддержка Homestead 2.0.2 (MC 1.20.1 / Java 21), двуязычный каталог RU/EN, синхронизация языка Minecraft, тёмная тема с круговой анимацией и системный трей.",
+    "pub_date":  "2026-12-26T17:55:04Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QjBMVk5HZjExaS83cXlpbVpEblovZ3RXT3dUMi9Dd2lnYmp1RzJqM2hpaWw5SUlscGhCOVZLNkFBUlJjeEk1bW1WOEdhLzRvTzJVZFFCMFBRenA4cmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYzMTg0CWZpbGU6Rmx1eExhdW5jaF8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKNmsrY25ZYzQvbytTZzFZNTI4eTFWNzdwQUM5dVBVZXNnYnBVS0taRkVuWGFkUVVLbWlnMWhOSElPY2Mxc0VKejBON01WK0s1TlVadHlHU0JqaStJRFE9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1Qno3NVJGOVhmRCsxMzRwbHRUWUVmeVpZZEcyUXRlNTBsWHE5bllUeko3R2VJbDVqR09qTXZhdlJHU29IR0ZvQTlsSGVmT3NOYkFsRjQwbGtqS1NPSUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA3NzAzCWZpbGU6Rmx1eExhdW5jaF8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKd0dpb1ZzUDd2L1dKQ291RWFhWW1zREN6VXl3aVVvbVdiYnNWWkdnU2tQcjZpZHpZRGxyK21lSHFaVStyTTNCWDhYMkJac3FJTXpvNE9SSHd4U21qQ2c9PQo=",
                                              "url":  "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.1.0/FluxLaunch_0.1.0_x64-setup.exe"
                                          }
                   }

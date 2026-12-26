@@ -1,17 +1,119 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-06T12:40:00Z",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-26T22:55:00Z",
   "modpacks": [
     {
+      "id": "homestead",
+      "name": "Homestead",
+      "subtitle": "Уютное выживание · 1.20.1",
+      "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, Create, эмоции Emotecraft, декор и полная русская и английская локализация.",
+      "version": "2.0.2",
+      "minecraftVersion": "1.20.1",
+      "fabricLoaderVersion": "0.20.1",
+      "free": true,
+      "badge": "Бесплатно",
+      "model3d": "cottage",
+      "accentTint": "#7A9A5A",
+      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/homestead-v2.0.2/homestead-2.0.2.pack",
+      "packSha256": "1862263f00a13afd6330a1d8962a44a6edc9a647452dc1ceaa4efa4491e96bf6",
+      "packSizeBytes": 902124018,
+      "recommendedRamMb": 6144,
+      "stats": {
+        "mods": 381,
+        "resourcepacks": 30,
+        "shaderpacks": 8
+      },
+      "releaseNotes": [
+        "381 мод для Fabric 1.20.1: Create, FTB Quests, Farmer's Delight, Emotecraft и Voice Chat",
+        "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера",
+        "87 анимаций Emotecraft, 30 ресурспаков и преднастроенные шейдеры Complementary + Euphoria"
+      ],
+      "locales": {
+        "ru": {
+          "name": "Homestead",
+          "subtitle": "Уютное выживание · 1.20.1",
+          "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, Create, эмоции Emotecraft, декор и полная русская и английская локализация.",
+          "badge": "Бесплатно",
+          "releaseNotes": [
+            "381 мод для Fabric 1.20.1: Create, FTB Quests, Farmer's Delight, Emotecraft и Voice Chat",
+            "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера",
+            "87 анимаций Emotecraft, 30 ресурспаков и преднастроенные шейдеры Complementary + Euphoria"
+          ]
+        },
+        "en": {
+          "name": "Homestead",
+          "subtitle": "A Cozy Survival Experience · 1.20.1",
+          "description": "A hand-crafted cozy survival and building modpack by Tokimi & CozyStudios: rich quests, vibrant landscapes, Create, Emotecraft animations, decor, and full English & Russian localization.",
+          "badge": "Free",
+          "releaseNotes": [
+            "381 Fabric 1.20.1 mods including Create, FTB Quests, Farmer's Delight, Emotecraft & Voice Chat",
+            "Full English & Russian localization — automatically synced with your launcher language",
+            "87 Emotecraft animations, 30 resource packs, and pre-tuned Complementary + Euphoria shaders"
+          ]
+        }
+      },
+      "author": {
+        "name": "Tokimi & CozyStudios",
+        "contributors": "Tokimi, codenamemeleon",
+        "role": {
+          "ru": "Оригинальная сборка",
+          "en": "Original modpack by"
+        },
+        "links": [
+          {
+            "kind": "website",
+            "label": "CozyStudios Wiki",
+            "url": "https://cozystudios.org/homestead/intro/"
+          },
+          {
+            "kind": "curseforge",
+            "label": "CurseForge",
+            "url": "https://www.curseforge.com/minecraft/modpacks/homestead-cozy"
+          },
+          {
+            "kind": "modrinth",
+            "label": "Modrinth",
+            "url": "https://modrinth.com/modpack/homestead"
+          },
+          {
+            "kind": "github",
+            "label": "GitHub",
+            "url": "https://github.com/iamtokimi/homestead"
+          },
+          {
+            "kind": "discord",
+            "label": "Discord",
+            "url": "https://discord.gg/qHB5D9uzHe"
+          },
+          {
+            "kind": "youtube",
+            "label": "YouTube",
+            "url": "https://www.youtube.com/@iamtokimi"
+          },
+          {
+            "kind": "patreon",
+            "label": "Patreon",
+            "url": "https://patreon.com/Tokimi"
+          },
+          {
+            "kind": "kofi",
+            "label": "Ko-fi",
+            "url": "https://ko-fi.com/tokimi"
+          }
+        ]
+      },
+      "updatedAt": "2026-12-26T22:55:00Z"
+    },
+    {
       "id": "vanilla-survival",
-      "name": "ВАНИЛЬНОЕ ВЫЖИВАНИЕ",
+      "name": "Ванильное выживание",
       "subtitle": "Реалистичный кооператив · 26.2",
       "description": "Сбалансированная бесплатная сборка для уютного выживания с друзьями: фотореалистичная графика, плавные анимации, физика блоков, живые деревни, смена времён года и голосовой чат.",
       "version": "1.0.0",
       "minecraftVersion": "26.2",
       "fabricLoaderVersion": "0.20.1",
       "free": true,
-      "badge": "БЕСПЛАТНО",
+      "badge": "Бесплатно",
       "model3d": "grass_block",
       "accentTint": "#4A7C59",
       "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/vanilla-survival-v1.0.0/vanilla-survival-1.0.0.pack",
@@ -28,6 +130,49 @@
         "Фотореалистичные текстуры Patrix 32x и 11 готовых пресетов шейдеров",
         "Живые деревни, 4 времени года, реалистичная кулинария и голосовой чат"
       ],
+      "locales": {
+        "ru": {
+          "name": "Ванильное выживание",
+          "subtitle": "Реалистичный кооператив · 26.2",
+          "description": "Сбалансированная бесплатная сборка для уютного выживания с друзьями: фотореалистичная графика, плавные анимации, физика блоков, живые деревни, смена времён года и голосовой чат.",
+          "badge": "Бесплатно",
+          "releaseNotes": [
+            "Актуальная версия Minecraft 26.2 с высокой стабильностью FPS",
+            "Фотореалистичные текстуры Patrix 32x и 11 готовых пресетов шейдеров",
+            "Живые деревни, 4 времени года, реалистичная кулинария и голосовой чат"
+          ]
+        },
+        "en": {
+          "name": "Vanilla Survival",
+          "subtitle": "Realistic Co-op · 26.2",
+          "description": "A balanced free modpack for cozy survival with friends: photorealistic Patrix 32x graphics, smooth animations, block physics, lively villages, four seasons, and proximity voice chat.",
+          "badge": "Free",
+          "releaseNotes": [
+            "Latest Minecraft 26.2 release tuned for high, stable FPS",
+            "Photorealistic Patrix 32x textures and 11 ready-to-use shader presets",
+            "Lively villages, four seasons, realistic cooking, and proximity voice chat"
+          ]
+        }
+      },
+      "author": {
+        "name": "VLaM1N · FluxLaunch",
+        "role": {
+          "ru": "Автор сборки",
+          "en": "Modpack author"
+        },
+        "links": [
+          {
+            "kind": "website",
+            "label": "FluxLaunch",
+            "url": "https://fluxlaunch.ru"
+          },
+          {
+            "kind": "github",
+            "label": "GitHub",
+            "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks"
+          }
+        ]
+      },
       "updatedAt": "2026-12-06T12:40:00Z"
     }
   ]
