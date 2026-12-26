@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.1",
-    "notes":  "FluxLaunch 0.1.1: Discord RPC («В главном меню» и «Играет в сборку»), аватары лиц игроков из скинов (Mojang, TLauncher, Ely.by) с кешированием, запрет запуска со стандартным ником Player, поддержка Homestead 2.0.2 и новые официальные иконки.",
-    "pub_date":  "2026-12-26T19:06:05Z",
+    "version":  "0.1.2",
+    "notes":  "FluxLaunch 0.1.2: отказоустойчивая докачка обновлений и сборок с подробными ошибками и автоповтором, авторизация Ely.by и LittleSkin (автопроверка сессии, офлайн-фолбэк, authlib-injector и аватары), автоматический read-only UUID с кнопкой «Сбросить» и переключатель Discord RPC.",
+    "pub_date":  "2026-12-26T20:18:16Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QjJkSk5NK01CbGRsZ1FlQjIwbEFXc3VtQmdORXdoZjlNSCtLRkkwMm85QTJsZUtKVHQ5ajVaekNZN01jNjByYlIxTHE1bmFuQ3N1RXc2Smp1MjZIQ1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzExOTYzCWZpbGU6Rmx1eExhdW5jaF8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKSG5qK1RNSk5oRnNWRXlieURDSUVrVVJIMktHdU5EZU55dU03QXNPWU9naVpSNXZOR284TjhUUkJDV2tURUR1eXdCa3lJeDFVMW9xZlZXK3VzLzV5QkE9PQo=",
-                                             "url":  "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.1.1/FluxLaunch_0.1.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QjBDcUhsT2FOeFg0Ym01dXlvU2dJYjc5RlNIMHdCNEZGNElOeVk3RHBhUEdISVdVRDF4dkhaZlI4TTc4TitRRWZxWEtlNExKbTZMWFRCZm96bTZuTXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE2Mjc0CWZpbGU6Rmx1eExhdW5jaF8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKSEdjUTNnSk5iZUFvMytCYkZIMEFjYWxpMmJoSjBFYTlZMjhvQXNkRGQrVkxNK3pXd0JiYVY2azV4VmhMOUd4MUkxc3FteXJmdEYxdTZ1Mm94cmtrQXc9PQo=",
+                                             "url":  "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.1.2/FluxLaunch_0.1.2_x64-setup.exe"
                                          }
                   }
 }
