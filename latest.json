@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "FluxLaunch 0.2.0: новая гибридная система VFS v2 (Dokany 2 PID-locked Union VFS + ленивый JVM VFS v2 без конфликтов JiJ), криптоконтейнер FLXP v2 (XChaCha20-Poly1305 + BLAKE3 Merkle + Ed25519), поддержка Fabric/Quilt/Forge/NeoForge, автоматический LaunchWatchdog (без зависания на 96%) и анти-отладочная защита.",
-  "pub_date": "2026-12-30T15:01:46Z",
+  "version": "0.2.1",
+  "notes": "FluxLaunch 0.2.1: исправлен запуск всех сборок под Dokany 2 (регистрация Mount Manager для Java NIO GetFinalPathNameByHandleW, RAM-слой с занулением для .fabric/processedMods без утечек .jar на диск, защита от Sharing Violation и зависших диалогов Fabric), исправлено нативное открытие папки сборок в Проводнике, полное перекрытие нижних модальных окон диалогом подтверждения и плавные анимации загрузки превью скинов и 3D-моделей сборок.",
+  "pub_date": "2026-12-30T15:48:03Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1Qi8xZWlUQ0ZnMlNwSFgvZlc2aEYzY2U4cEp6N1ZIcGpIUnFwVitOZWQyVEhWZXJnNVA1NUVsVkNycCtBT2VrR2loT21hZTRxQmFjamJBSFFNcmlBSGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNzcxCWZpbGU6Rmx1eExhdW5jaF8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKWTlVKzRyN1JzS1VjRy81MHVMYnhHd3IyNXM1dDZpcGxLS1AyR1d5amNOa2ZuSHh5RTJ2R1BNQzdBR1dxTndHYjJ0NmU2bFVCUnVIZ2N6TmZ2ME5uQXc9PQo=",
-      "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.2.0/FluxLaunch_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QnhMbVNrY2t2Z1hjWFpPTU5UN29KTE12NmQzSzR1a29WbExjUUtSQThvWEdtWG1xbE5UQjhmZjZFTDBMOWxTUCsyVE1VVm16dGpoSG1WT2NXZy8xRUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ1NTEwCWZpbGU6Rmx1eExhdW5jaF8wLjIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEKR25QWmRUeGdlOEl5OEpPRGlUaldRRjJFVHNrU1NaVFc0ZU1TeWYvNSt3eWM3YlQ4TkZyVnM5OHVGK2IrTUVaNVBSN3JhM3N0Z3NZSWRWU2t6WWVrQUE9PQo=",
+      "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.2.1/FluxLaunch_0.2.1_x64-setup.exe"
     }
   }
 }
