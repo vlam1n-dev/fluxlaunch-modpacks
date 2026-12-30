@@ -1,22 +1,25 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T22:55:00Z",
+  "updatedAt": "2026-12-30T14:55:00Z",
   "modpacks": [
     {
       "id": "homestead",
       "name": "Homestead",
       "subtitle": "Уютное выживание · 1.20.1",
       "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, Create, эмоции Emotecraft, декор и полная русская и английская локализация.",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "minecraftVersion": "1.20.1",
       "fabricLoaderVersion": "0.20.1",
+      "loader": "fabric",
+      "loaderVersion": "0.20.1",
+      "requiredJavaMajor": 21,
       "free": true,
       "badge": "Бесплатно",
       "model3d": "cottage",
       "accentTint": "#7A9A5A",
-      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/homestead-v2.0.2/homestead-2.0.2.pack",
-      "packSha256": "1862263f00a13afd6330a1d8962a44a6edc9a647452dc1ceaa4efa4491e96bf6",
-      "packSizeBytes": 902124018,
+      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/homestead-v2.0.3/homestead-2.0.3.pack",
+      "packSha256": "6d27f03b86f8049de2f63013281c5fd2174fd87cf87f9a8263f74319ed9b6e2c",
+      "packSizeBytes": 879512185,
       "recommendedRamMb": 6144,
       "stats": {
         "mods": 381,
@@ -24,7 +27,7 @@
         "shaderpacks": 8
       },
       "releaseNotes": [
-        "381 мод для Fabric 1.20.1: Create, FTB Quests, Farmer's Delight, Emotecraft и Voice Chat",
+        "Обновлённый контейнер FLXP v2 (XChaCha20-Poly1305 + BLAKE3 Merkle + Ed25519) — все 381 мод и 346 библиотек запускаются стабильно без конфликтов",
         "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера",
         "87 анимаций Emotecraft, 30 ресурспаков и преднастроенные шейдеры Complementary + Euphoria"
       ],
@@ -35,7 +38,7 @@
           "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, Create, эмоции Emotecraft, декор и полная русская и английская локализация.",
           "badge": "Бесплатно",
           "releaseNotes": [
-            "381 мод для Fabric 1.20.1: Create, FTB Quests, Farmer's Delight, Emotecraft и Voice Chat",
+            "Обновлённый контейнер FLXP v2 (XChaCha20-Poly1305 + BLAKE3 Merkle + Ed25519) — все 381 мод и 346 библиотек запускаются стабильно без конфликтов",
             "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера",
             "87 анимаций Emotecraft, 30 ресурспаков и преднастроенные шейдеры Complementary + Euphoria"
           ]
@@ -46,7 +49,7 @@
           "description": "A hand-crafted cozy survival and building modpack by Tokimi & CozyStudios: rich quests, vibrant landscapes, Create, Emotecraft animations, decor, and full English & Russian localization.",
           "badge": "Free",
           "releaseNotes": [
-            "381 Fabric 1.20.1 mods including Create, FTB Quests, Farmer's Delight, Emotecraft & Voice Chat",
+            "Upgraded FLXP v2 container (XChaCha20-Poly1305 + BLAKE3 Merkle + Ed25519) — all 381 mods & 346 nested libs launch cleanly",
             "Full English & Russian localization — automatically synced with your launcher language",
             "87 Emotecraft animations, 30 resource packs, and pre-tuned Complementary + Euphoria shaders"
           ]
@@ -102,23 +105,26 @@
           }
         ]
       },
-      "updatedAt": "2026-12-26T22:55:00Z"
+      "updatedAt": "2026-12-30T14:55:00Z"
     },
     {
       "id": "vanilla-survival",
       "name": "Ванильное выживание",
       "subtitle": "Реалистичный кооператив · 26.2",
       "description": "Сбалансированная бесплатная сборка для уютного выживания с друзьями: фотореалистичная графика, плавные анимации, физика блоков, живые деревни, смена времён года и голосовой чат.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minecraftVersion": "26.2",
       "fabricLoaderVersion": "0.20.1",
+      "loader": "fabric",
+      "loaderVersion": "0.20.1",
+      "requiredJavaMajor": 25,
       "free": true,
       "badge": "Бесплатно",
       "model3d": "grass_block",
       "accentTint": "#4A7C59",
-      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/vanilla-survival-v1.0.0/vanilla-survival-1.0.0.pack",
-      "packSha256": "360028b035492e69fab71351bd2298a7843c290fb3844b6680e1d4753abdf2d4",
-      "packSizeBytes": 428184236,
+      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/vanilla-survival-v1.0.1/vanilla-survival-1.0.1.pack",
+      "packSha256": "abcf73aa081f9f68c88a5ec7970cc65288ce3c25425ca1868226b199626ab3b3",
+      "packSizeBytes": 440861068,
       "recommendedRamMb": 5120,
       "stats": {
         "mods": 91,
@@ -126,7 +132,7 @@
         "shaderpacks": 11
       },
       "releaseNotes": [
-        "Актуальная версия Minecraft 26.2 с высокой стабильностью FPS",
+        "Обновлённый контейнер FLXP v2 — стабильная подгрузка всех 91 мода и 186 вложенных модулей без вылетов",
         "Фотореалистичные текстуры Patrix 32x и 11 готовых пресетов шейдеров",
         "Живые деревни, 4 времени года, реалистичная кулинария и голосовой чат"
       ],
@@ -137,7 +143,7 @@
           "description": "Сбалансированная бесплатная сборка для уютного выживания с друзьями: фотореалистичная графика, плавные анимации, физика блоков, живые деревни, смена времён года и голосовой чат.",
           "badge": "Бесплатно",
           "releaseNotes": [
-            "Актуальная версия Minecraft 26.2 с высокой стабильностью FPS",
+            "Обновлённый контейнер FLXP v2 — стабильная подгрузка всех 91 мода и 186 вложенных модулей без вылетов",
             "Фотореалистичные текстуры Patrix 32x и 11 готовых пресетов шейдеров",
             "Живые деревни, 4 времени года, реалистичная кулинария и голосовой чат"
           ]
@@ -148,7 +154,7 @@
           "description": "A balanced free modpack for cozy survival with friends: photorealistic Patrix 32x graphics, smooth animations, block physics, lively villages, four seasons, and proximity voice chat.",
           "badge": "Free",
           "releaseNotes": [
-            "Latest Minecraft 26.2 release tuned for high, stable FPS",
+            "Upgraded FLXP v2 container — reliable loading of all 91 mods & 186 nested modules with zero crashes",
             "Photorealistic Patrix 32x textures and 11 ready-to-use shader presets",
             "Lively villages, four seasons, realistic cooking, and proximity voice chat"
           ]
@@ -173,7 +179,7 @@
           }
         ]
       },
-      "updatedAt": "2026-12-06T12:40:00Z"
+      "updatedAt": "2026-12-30T14:55:00Z"
     }
   ]
 }
