@@ -27,7 +27,7 @@
         "shaderpacks": 8
       },
       "releaseNotes": [
-        "Обновлённый контейнер FLXP v2 (XChaCha20-Poly1305 + BLAKE3 Merkle + Ed25519) — все 381 мод и 346 библиотек запускаются стабильно без конфликтов",
+        "381 мод для Fabric 1.20.1: Create, FTB Quests, Farmer's Delight, Emotecraft и голосовой чат",
         "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера",
         "87 анимаций Emotecraft, 30 ресурспаков и преднастроенные шейдеры Complementary + Euphoria"
       ],
@@ -38,7 +38,7 @@
           "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, Create, эмоции Emotecraft, декор и полная русская и английская локализация.",
           "badge": "Бесплатно",
           "releaseNotes": [
-            "Обновлённый контейнер FLXP v2 (XChaCha20-Poly1305 + BLAKE3 Merkle + Ed25519) — все 381 мод и 346 библиотек запускаются стабильно без конфликтов",
+            "381 мод для Fabric 1.20.1: Create, FTB Quests, Farmer's Delight, Emotecraft и голосовой чат",
             "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера",
             "87 анимаций Emotecraft, 30 ресурспаков и преднастроенные шейдеры Complementary + Euphoria"
           ]
@@ -49,7 +49,7 @@
           "description": "A hand-crafted cozy survival and building modpack by Tokimi & CozyStudios: rich quests, vibrant landscapes, Create, Emotecraft animations, decor, and full English & Russian localization.",
           "badge": "Free",
           "releaseNotes": [
-            "Upgraded FLXP v2 container (XChaCha20-Poly1305 + BLAKE3 Merkle + Ed25519) — all 381 mods & 346 nested libs launch cleanly",
+            "381 Fabric 1.20.1 mods including Create, FTB Quests, Farmer's Delight, Emotecraft & Voice Chat",
             "Full English & Russian localization — automatically synced with your launcher language",
             "87 Emotecraft animations, 30 resource packs, and pre-tuned Complementary + Euphoria shaders"
           ]
@@ -132,7 +132,7 @@
         "shaderpacks": 11
       },
       "releaseNotes": [
-        "Обновлённый контейнер FLXP v2 — стабильная подгрузка всех 91 мода и 186 вложенных модулей без вылетов",
+        "Актуальная версия Minecraft 26.2 с высокой стабильностью FPS и 91 модом",
         "Фотореалистичные текстуры Patrix 32x и 11 готовых пресетов шейдеров",
         "Живые деревни, 4 времени года, реалистичная кулинария и голосовой чат"
       ],
@@ -143,7 +143,7 @@
           "description": "Сбалансированная бесплатная сборка для уютного выживания с друзьями: фотореалистичная графика, плавные анимации, физика блоков, живые деревни, смена времён года и голосовой чат.",
           "badge": "Бесплатно",
           "releaseNotes": [
-            "Обновлённый контейнер FLXP v2 — стабильная подгрузка всех 91 мода и 186 вложенных модулей без вылетов",
+            "Актуальная версия Minecraft 26.2 с высокой стабильностью FPS и 91 модом",
             "Фотореалистичные текстуры Patrix 32x и 11 готовых пресетов шейдеров",
             "Живые деревни, 4 времени года, реалистичная кулинария и голосовой чат"
           ]
@@ -154,7 +154,7 @@
           "description": "A balanced free modpack for cozy survival with friends: photorealistic Patrix 32x graphics, smooth animations, block physics, lively villages, four seasons, and proximity voice chat.",
           "badge": "Free",
           "releaseNotes": [
-            "Upgraded FLXP v2 container — reliable loading of all 91 mods & 186 nested modules with zero crashes",
+            "Latest Minecraft 26.2 release with 91 mods tuned for smooth, stable FPS",
             "Photorealistic Patrix 32x textures and 11 ready-to-use shader presets",
             "Lively villages, four seasons, realistic cooking, and proximity voice chat"
           ]

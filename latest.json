@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "FluxLaunch 0.2.1: исправлен запуск всех сборок под Dokany 2 (регистрация Mount Manager для Java NIO GetFinalPathNameByHandleW, RAM-слой с занулением для .fabric/processedMods без утечек .jar на диск, защита от Sharing Violation и зависших диалогов Fabric), исправлено нативное открытие папки сборок в Проводнике, полное перекрытие нижних модальных окон диалогом подтверждения и плавные анимации загрузки превью скинов и 3D-моделей сборок.",
-  "pub_date": "2026-12-30T15:48:03Z",
+  "version": "0.2.2",
+  "notes": "FluxLaunch 0.2.2: удобные переключатели оптимизации запуска в настройках с автоопределением видеокарты (NVIDIA, AMD, Intel) и защитой от дублирования аргументов, честный прогресс загрузки и запуска от 0% до 100%, исправление ложных уведомлений об ошибках при старте сборок, мгновенное отображение загруженных аватаров и 3D-превью без повторного мерцания.",
+  "pub_date": "2027-01-01T15:26:48Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QnhMbVNrY2t2Z1hjWFpPTU5UN29KTE12NmQzSzR1a29WbExjUUtSQThvWEdtWG1xbE5UQjhmZjZFTDBMOWxTUCsyVE1VVm16dGpoSG1WT2NXZy8xRUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ1NTEwCWZpbGU6Rmx1eExhdW5jaF8wLjIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEKR25QWmRUeGdlOEl5OEpPRGlUaldRRjJFVHNrU1NaVFc0ZU1TeWYvNSt3eWM3YlQ4TkZyVnM5OHVGK2IrTUVaNVBSN3JhM3N0Z3NZSWRWU2t6WWVrQUE9PQo=",
-      "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.2.1/FluxLaunch_0.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1Qisrdi9obGFjbEkyVk9lRHdEeUZBMEw4SHBubG1TT2o3ZU0yelNObTlaSjcyZ1FNNFBXN0FPaTNIQ1JqL1ZtdXg4dExCODhXdm5JdVk1bXp0Rk0rK1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE2ODUwCWZpbGU6Rmx1eExhdW5jaF8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKa1d2bmhkNTFUZTZjNGZzME9WMDlkNUZLOEJxS3Fsclp6K3ROTlh2VU5NMVo3VFVsT00vSm9JZFJtZTlmc0U4cUoveGZNazVPenl2Nk9jc3dJRjRYQWc9PQo=",
+      "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.2.2/FluxLaunch_0.2.2_x64-setup.exe"
     }
   }
 }
