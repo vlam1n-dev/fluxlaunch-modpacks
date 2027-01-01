@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T14:55:00Z",
+  "updatedAt": "2027-01-01T18:25:00Z",
   "modpacks": [
     {
       "id": "homestead",
       "name": "Homestead",
       "subtitle": "Уютное выживание · 1.20.1",
-      "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, Create, эмоции Emotecraft, декор и полная русская и английская локализация.",
-      "version": "2.0.3",
+      "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, обновлённые деревни, новые боссы, Create, Waystones, эмоции Emotecraft, декор и полная русская и английская локализация.",
+      "version": "2.0.4",
       "minecraftVersion": "1.20.1",
       "fabricLoaderVersion": "0.20.1",
       "loader": "fabric",
@@ -17,41 +17,44 @@
       "badge": "Бесплатно",
       "model3d": "cottage",
       "accentTint": "#7A9A5A",
-      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/homestead-v2.0.3/homestead-2.0.3.pack",
-      "packSha256": "6d27f03b86f8049de2f63013281c5fd2174fd87cf87f9a8263f74319ed9b6e2c",
-      "packSizeBytes": 879512185,
+      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/homestead-v2.0.4/homestead-2.0.4.pack",
+      "packSha256": "f5f9cfaf79223a17ee0709cb621335f5bfadc8b2c6bf526bb7cd6c20590e4900",
+      "packSizeBytes": 892830290,
       "recommendedRamMb": 6144,
       "stats": {
-        "mods": 381,
+        "mods": 386,
         "resourcepacks": 30,
         "shaderpacks": 8
       },
       "releaseNotes": [
-        "381 мод для Fabric 1.20.1: Create, FTB Quests, Farmer's Delight, Emotecraft и голосовой чат",
-        "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера",
-        "87 анимаций Emotecraft, 30 ресурспаков и преднастроенные шейдеры Complementary + Euphoria"
+        "Новое в 2.0.4: боссы из Boss Madness, переработанные деревни ChoiceTheorem's Overhauled Village и обновлённый путь в Энд с End Remastered",
+        "Новое в 2.0.4: путевые камни Waystones для быстрого перемещения по миру и станция улучшения предметов Upgrader",
+        "386 модов: Create, FTB Quests, Farmer's Delight, Emotecraft, голосовой чат, 30 ресурспаков и преднастроенные шейдеры",
+        "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера"
       ],
       "locales": {
         "ru": {
           "name": "Homestead",
           "subtitle": "Уютное выживание · 1.20.1",
-          "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, Create, эмоции Emotecraft, декор и полная русская и английская локализация.",
+          "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, обновлённые деревни, новые боссы, Create, Waystones, эмоции Emotecraft, декор и полная русская и английская локализация.",
           "badge": "Бесплатно",
           "releaseNotes": [
-            "381 мод для Fabric 1.20.1: Create, FTB Quests, Farmer's Delight, Emotecraft и голосовой чат",
-            "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера",
-            "87 анимаций Emotecraft, 30 ресурспаков и преднастроенные шейдеры Complementary + Euphoria"
+            "Новое в 2.0.4: боссы из Boss Madness, переработанные деревни ChoiceTheorem's Overhauled Village и обновлённый путь в Энд с End Remastered",
+            "Новое в 2.0.4: путевые камни Waystones для быстрого перемещения по миру и станция улучшения предметов Upgrader",
+            "386 модов: Create, FTB Quests, Farmer's Delight, Emotecraft, голосовой чат, 30 ресурспаков и преднастроенные шейдеры",
+            "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера"
           ]
         },
         "en": {
           "name": "Homestead",
           "subtitle": "A Cozy Survival Experience · 1.20.1",
-          "description": "A hand-crafted cozy survival and building modpack by Tokimi & CozyStudios: rich quests, vibrant landscapes, Create, Emotecraft animations, decor, and full English & Russian localization.",
+          "description": "A hand-crafted cozy survival and building modpack by Tokimi & CozyStudios: rich quests, vibrant landscapes, overhauled villages, new bosses, Create, Waystones, Emotecraft animations, decor, and full English & Russian localization.",
           "badge": "Free",
           "releaseNotes": [
-            "381 Fabric 1.20.1 mods including Create, FTB Quests, Farmer's Delight, Emotecraft & Voice Chat",
-            "Full English & Russian localization — automatically synced with your launcher language",
-            "87 Emotecraft animations, 30 resource packs, and pre-tuned Complementary + Euphoria shaders"
+            "New in 2.0.4: Boss Madness encounters, ChoiceTheorem's Overhauled Villages, and End Remastered progression",
+            "New in 2.0.4: Waystones fast travel across your world and the Upgrader item upgrade station",
+            "386 mods including Create, FTB Quests, Farmer's Delight, Emotecraft, Voice Chat, 30 resource packs & pre-tuned shaders",
+            "Full English & Russian localization — automatically synced with your launcher language"
           ]
         }
       },
@@ -105,7 +108,7 @@
           }
         ]
       },
-      "updatedAt": "2026-12-30T14:55:00Z"
+      "updatedAt": "2027-01-01T18:25:00Z"
     },
     {
       "id": "vanilla-survival",
