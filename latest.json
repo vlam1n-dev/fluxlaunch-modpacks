@@ -1,11 +1,11 @@
 {
-  "version": "0.2.2",
-  "notes": "FluxLaunch 0.2.2: удобные переключатели оптимизации запуска в настройках с автоопределением видеокарты (NVIDIA, AMD, Intel) и защитой от дублирования аргументов, честный прогресс загрузки и запуска от 0% до 100%, исправление ложных уведомлений об ошибках при старте сборок, мгновенное отображение загруженных аватаров и 3D-превью без повторного мерцания.",
-  "pub_date": "2027-01-01T15:26:48Z",
+  "version": "0.2.3",
+  "notes": "FluxLaunch 0.2.3: исправлен вылет игры при открытии меню шейдеров Iris, восстановлено отображение, переключение и сохранение настроек всех шейдеров в сборках, а также улучшено автовосстановление папки запуска после аварийного закрытия игры.",
+  "pub_date": "2027-01-01T15:57:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1Qisrdi9obGFjbEkyVk9lRHdEeUZBMEw4SHBubG1TT2o3ZU0yelNObTlaSjcyZ1FNNFBXN0FPaTNIQ1JqL1ZtdXg4dExCODhXdm5JdVk1bXp0Rk0rK1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE2ODUwCWZpbGU6Rmx1eExhdW5jaF8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKa1d2bmhkNTFUZTZjNGZzME9WMDlkNUZLOEJxS3Fsclp6K3ROTlh2VU5NMVo3VFVsT00vSm9JZFJtZTlmc0U4cUoveGZNazVPenl2Nk9jc3dJRjRYQWc9PQo=",
-      "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.2.2/FluxLaunch_0.2.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QjdyMXJzVEN3RzF6TkRnZm1vMXoxTThRM00vdVI4WUdlRHl6SlorWTRyeUk1QVV5eFBzK1dhdHppR0lPem9Mb1VBTVlRUHhjeGlUYjA2VnhZQWJyc1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE4ODkzCWZpbGU6Rmx1eExhdW5jaF8wLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMKL2pORk1SemVnMjB5R0xtSmZDL2tOVEErR1BFM1ZQUzQxV2ZiK090UU96STllQXc3NGdWMklpY1lwTEMwRGpKSEZ3SVQwb2J6OEFINkx0TFZjcUdqQ3c9PQo=",
+      "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.2.3/FluxLaunch_0.2.3_x64-setup.exe"
     }
   }
 }
