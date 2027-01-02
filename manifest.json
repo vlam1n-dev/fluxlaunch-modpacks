@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-02T12:52:00Z",
+  "updatedAt": "2027-01-02T15:52:00Z",
   "categories": [
     {
       "id": "survival",
@@ -35,7 +35,7 @@
       "category": "survival",
       "subcategory": "vanilla-plus",
       "installCount": 13,
-      "version": "2.0.4",
+      "version": "2.0.5",
       "minecraftVersion": "1.20.1",
       "fabricLoaderVersion": "0.20.1",
       "loader": "fabric",
@@ -45,22 +45,46 @@
       "badge": "Бесплатно",
       "model3d": "cottage",
       "accentTint": "#7A9A5A",
-      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/homestead-v2.0.4/homestead-2.0.4.pack",
-      "packSha256": "f5f9cfaf79223a17ee0709cb621335f5bfadc8b2c6bf526bb7cd6c20590e4900",
-      "packSizeBytes": 892830290,
+      "downloadUrl": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/homestead-v2.0.5/homestead-2.0.5.pack",
+      "packSha256": "a8756df5f3231e40298d4be0a46e9a09f885105ed01344dbec22ae3510e0d1d7",
+      "packSizeBytes": 892734714,
+      "deltas": [
+        {
+          "fromVersion": "2.0.4",
+          "fromSha256": "f5f9cfaf79223a17ee0709cb621335f5bfadc8b2c6bf526bb7cd6c20590e4900",
+          "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/homestead-v2.0.5/homestead-2.0.4-to-2.0.5.fdelta",
+          "sha256": "44db572c04c4953e580e910ce673883ff325b2913960b1ff0045b44631c08dfa",
+          "sizeBytes": 953104
+        }
+      ],
       "recommendedRamMb": 6144,
       "stats": {
-        "mods": 386,
+        "mods": 385,
         "resourcepacks": 30,
         "shaderpacks": 8
       },
       "releaseNotes": [
-        "Новое в 2.0.4: боссы из Boss Madness, переработанные деревни ChoiceTheorem's Overhauled Village и обновлённый путь в Энд с End Remastered",
-        "Новое в 2.0.4: путевые камни Waystones для быстрого перемещения по миру и станция улучшения предметов Upgrader",
-        "386 модов: Create, FTB Quests, Farmer's Delight, Emotecraft, голосовой чат, 30 ресурспаков и преднастроенные шейдеры",
+        "Новое в 2.0.5: полностью удалён мод Upgrader для сохранения сбалансированной прогрессии сборки",
+        "Включает боссов Boss Madness, переработанные деревни ChoiceTheorem's Overhauled Village, End Remastered и Waystones",
+        "385 модов: Create, FTB Quests, Farmer's Delight, Emotecraft, голосовой чат, 30 ресурспаков и преднастроенные шейдеры",
         "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера"
       ],
       "versionHistory": [
+        {
+          "version": "2.0.5",
+          "releasedAt": "2027-01-02",
+          "minecraftVersion": "1.20.1",
+          "changes": {
+            "ru": [
+              "Полностью удалён мод Upgrader из сборки для сохранения игрового баланса",
+              "Все остальные модификации (385 модов), настройки, ресурспаки и шейдеры сохранены без изменений"
+            ],
+            "en": [
+              "Completely removed the Upgrader mod to preserve balanced survival progression",
+              "All other 385 mods, configs, resource packs, and shader presets remain intact"
+            ]
+          }
+        },
         {
           "version": "2.0.4",
           "releasedAt": "2027-01-01",
@@ -122,9 +146,9 @@
           "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, обновлённые деревни, новые боссы, Create, Waystones, эмоции Emotecraft, декор и полная русская и английская локализация.",
           "badge": "Бесплатно",
           "releaseNotes": [
-            "Новое в 2.0.4: боссы из Boss Madness, переработанные деревни ChoiceTheorem's Overhauled Village и обновлённый путь в Энд с End Remastered",
-            "Новое в 2.0.4: путевые камни Waystones для быстрого перемещения по миру и станция улучшения предметов Upgrader",
-            "386 модов: Create, FTB Quests, Farmer's Delight, Emotecraft, голосовой чат, 30 ресурспаков и преднастроенные шейдеры",
+            "Новое в 2.0.5: полностью удалён мод Upgrader для сохранения сбалансированной прогрессии сборки",
+            "Включает боссов Boss Madness, переработанные деревни ChoiceTheorem's Overhauled Village, End Remastered и Waystones",
+            "385 модов: Create, FTB Quests, Farmer's Delight, Emotecraft, голосовой чат, 30 ресурспаков и преднастроенные шейдеры",
             "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера"
           ]
         },
@@ -134,9 +158,9 @@
           "description": "A hand-crafted cozy survival and building modpack by Tokimi & CozyStudios: rich quests, vibrant landscapes, overhauled villages, new bosses, Create, Waystones, Emotecraft animations, decor, and full English & Russian localization.",
           "badge": "Free",
           "releaseNotes": [
-            "New in 2.0.4: Boss Madness encounters, ChoiceTheorem's Overhauled Villages, and End Remastered progression",
-            "New in 2.0.4: Waystones fast travel across your world and the Upgrader item upgrade station",
-            "386 mods including Create, FTB Quests, Farmer's Delight, Emotecraft, Voice Chat, 30 resource packs & pre-tuned shaders",
+            "New in 2.0.5: completely removed the Upgrader mod to keep survival progression balanced",
+            "Includes Boss Madness encounters, ChoiceTheorem's Overhauled Villages, End Remastered, and Waystones fast travel",
+            "385 mods including Create, FTB Quests, Farmer's Delight, Emotecraft, Voice Chat, 30 resource packs & pre-tuned shaders",
             "Full English & Russian localization — automatically synced with your launcher language"
           ]
         }
@@ -191,7 +215,7 @@
           }
         ]
       },
-      "updatedAt": "2027-01-01T18:25:00Z"
+      "updatedAt": "2027-01-02T15:52:00Z"
     },
     {
       "id": "vanilla-survival",
