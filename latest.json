@@ -1,11 +1,11 @@
 {
-  "version": "0.2.5",
-  "notes": "• Обновлён каталог сборок: панель категорий и подкатегорий слева, разделы «Популярные» и «Установленные» и счётчик установок\n• Переработано окно сборки: список прошлых версий и удаление сборки с выбором сохранения данных игрока\n• Обновлён Discord Rich Presence: живые статусы (установка, в меню игры, одиночный мир, сетевая игра) и отображение текущей сборки\n• Приоритет TLauncher для превью скина и опция автоматического применения найденного скина в одиночной и сетевой игре\n• Ускорен запуск лаунчера и обновление каталога сборок, добавлено окно «Что нового», защита от двойного запуска и прерывания активной сборки",
-  "pub_date": "2027-01-02T13:26:56Z",
+  "version": "0.3.0",
+  "notes": "• Управление сборкой (BETA): полноценные настройки Minecraft и установленных модов (Sodium, Sodium Extra, Iris и шейдеры), расчёт нагрузки на ОЗУ/VRAM/CPU, галерея скриншотов и резервные копии миров\n• Быстрые дельта-обновления сборок: при выходе новой версии скачиваются только изменённые файлы вместо полного перекачивания\n• Умный анализатор вылетов: понятная причина сбоя, код ошибки, советы по решению и удобное копирование компактного лога\n• Статистика времени игры в каждой сборке и дата последнего запуска\n• Кнопка обновления скина со сбросом кэша для всех режимов аккаунта и защита от смены аккаунта во время запуска игры\n• Сворачивание лаунчера в трей на время игры с автоматическим возвратом окна после выхода\n• Стабильная скорость скачивания без резких просадок и плавная анимация всех модальных окон",
+  "pub_date": "2027-01-02T15:59:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1Qno5RzdnZEQ0dHNKaXFuRG1yZTZObGRVUkdsSzh6emQ0bHpnQlZLc2RnN3llTlFYNTQxUGMveWluYVVYNi9WdExXOVFGZjVEK3Y1SDh3alozVG5vc3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk2NDE2CWZpbGU6Rmx1eExhdW5jaF8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKSk1JZitWbThFK2doZmNkVGpjU001cWpia1Yrb3NONFBNRVF2SDJzdFRGcy9sUklQdndrVEZqaUdWdW56NER4QzNpZUpHaG9jRzJRTEVndHFlRVpsQ0E9PQo=",
-      "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.2.5/FluxLaunch_0.2.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1Qjlsbm41cFpzM2lNbVdsV2pKOCttYSszVmNGbTQwWVhQdFU5SXlRcDJXSUlNNklNL09ycHpUN0wxSVZqNml4UnBtYUdTRDR1TjZKSGx0NHNUUy9OQ3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA1NTU2CWZpbGU6Rmx1eExhdW5jaF8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKaWJuU2duNm9UcUNSTHdyOE10NmxGNjNVODBwV1lkMEFmVm9tSlF3dXgzR295cEhKVTRoTEY2WU5QRXlnODRrS0s2T3Avb1VpVG9wUnUrZFFFRFZMQlE9PQo=",
+      "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.3.0/FluxLaunch_0.3.0_x64-setup.exe"
     }
   }
 }
