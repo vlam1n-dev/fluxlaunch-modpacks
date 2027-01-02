@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
-  "notes": "FluxLaunch 0.2.4: исправлен вылет игры при входе в одиночный мир или на сервер в сборке Homestead, повышена стабильность создания и сохранения миров, а также улучшена работа шейдеров после переключения.",
-  "pub_date": "2027-01-01T16:20:37Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1QjVBczZUVDBpdEpZT2tpRHJJN3R0RjQ4eDlOcFNCdVZTTnpLdyszV0VMeEZISVpNanAwODZGNjFXYnUrZ2FLVEc4RWkxdDdrODRqakVldmVnWGU5alFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIwMzEyCWZpbGU6Rmx1eExhdW5jaF8wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKZFFsYzN5RFk4R0EzSnV2RTVENDRZMnNvNjZvVk9QUVBpdXIwSitTRDFUY3FPS2tXLytqelJXOTljbDZrSi94bGREeTQwYmJDMUpaUEVmbkdOeU1TQUE9PQo=",
-      "url": "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.2.4/FluxLaunch_0.2.4_x64-setup.exe"
-    }
-  }
+    "version":  "0.2.5",
+    "notes":  "РІР‚Сћ Р С›Р В±Р Р…Р С•Р Р†Р В»РЎвЂР Р… Р С”Р В°РЎвЂљР В°Р В»Р С•Р С– РЎРѓР В±Р С•РЎР‚Р С•Р С”: Р С—Р В°Р Р…Р ВµР В»РЎРЉ Р С”Р В°РЎвЂљР ВµР С–Р С•РЎР‚Р С‘Р в„– Р С‘ Р С—Р С•Р Т‘Р С”Р В°РЎвЂљР ВµР С–Р С•РЎР‚Р С‘Р в„– РЎРѓР В»Р ВµР Р†Р В°, РЎР‚Р В°Р В·Р Т‘Р ВµР В»РЎвЂ№ Р’В«Р СџР С•Р С—РЎС“Р В»РЎРЏРЎР‚Р Р…РЎвЂ№Р ВµР’В» Р С‘ Р’В«Р Р€РЎРѓРЎвЂљР В°Р Р…Р С•Р Р†Р В»Р ВµР Р…Р Р…РЎвЂ№Р ВµР’В» Р С‘ РЎРѓРЎвЂЎРЎвЂРЎвЂљРЎвЂЎР С‘Р С” РЎС“РЎРѓРЎвЂљР В°Р Р…Р С•Р Р†Р С•Р С”\nРІР‚Сћ Р СџР ВµРЎР‚Р ВµРЎР‚Р В°Р В±Р С•РЎвЂљР В°Р Р…Р С• Р С•Р С”Р Р…Р С• РЎРѓР В±Р С•РЎР‚Р С”Р С‘: РЎРѓР С—Р С‘РЎРѓР С•Р С” Р С—РЎР‚Р С•РЎв‚¬Р В»РЎвЂ№РЎвЂ¦ Р Р†Р ВµРЎР‚РЎРѓР С‘Р в„– Р С‘ РЎС“Р Т‘Р В°Р В»Р ВµР Р…Р С‘Р Вµ РЎРѓР В±Р С•РЎР‚Р С”Р С‘ РЎРѓ Р Р†РЎвЂ№Р В±Р С•РЎР‚Р С•Р С РЎРѓР С•РЎвЂ¦РЎР‚Р В°Р Р…Р ВµР Р…Р С‘РЎРЏ Р Т‘Р В°Р Р…Р Р…РЎвЂ№РЎвЂ¦ Р С‘Р С–РЎР‚Р С•Р С”Р В°\nРІР‚Сћ Р С›Р В±Р Р…Р С•Р Р†Р В»РЎвЂР Р… Discord Rich Presence: Р В¶Р С‘Р Р†РЎвЂ№Р Вµ РЎРѓРЎвЂљР В°РЎвЂљРЎС“РЎРѓРЎвЂ№ (РЎС“РЎРѓРЎвЂљР В°Р Р…Р С•Р Р†Р С”Р В°, Р Р† Р СР ВµР Р…РЎР‹ Р С‘Р С–РЎР‚РЎвЂ№, Р С•Р Т‘Р С‘Р Р…Р С•РЎвЂЎР Р…РЎвЂ№Р в„– Р СР С‘РЎР‚, РЎРѓР ВµРЎвЂљР ВµР Р†Р В°РЎРЏ Р С‘Р С–РЎР‚Р В°) Р С‘ Р С•РЎвЂљР С•Р В±РЎР‚Р В°Р В¶Р ВµР Р…Р С‘Р Вµ РЎвЂљР ВµР С”РЎС“РЎвЂ°Р ВµР в„– РЎРѓР В±Р С•РЎР‚Р С”Р С‘\nРІР‚Сћ Р СџРЎР‚Р С‘Р С•РЎР‚Р С‘РЎвЂљР ВµРЎвЂљ TLauncher Р Т‘Р В»РЎРЏ Р С—РЎР‚Р ВµР Р†РЎРЉРЎР‹ РЎРѓР С”Р С‘Р Р…Р В° Р С‘ Р С•Р С—РЎвЂ Р С‘РЎРЏ Р В°Р Р†РЎвЂљР С•Р СР В°РЎвЂљР С‘РЎвЂЎР ВµРЎРѓР С”Р С•Р С–Р С• Р С—РЎР‚Р С‘Р СР ВµР Р…Р ВµР Р…Р С‘РЎРЏ Р Р…Р В°Р в„–Р Т‘Р ВµР Р…Р Р…Р С•Р С–Р С• РЎРѓР С”Р С‘Р Р…Р В° Р Р† Р С•Р Т‘Р С‘Р Р…Р С•РЎвЂЎР Р…Р С•Р в„– Р С‘ РЎРѓР ВµРЎвЂљР ВµР Р†Р С•Р в„– Р С‘Р С–РЎР‚Р Вµ\nРІР‚Сћ Р Р€РЎРѓР С”Р С•РЎР‚Р ВµР Р…Р С• Р С•Р В±Р Р…Р С•Р Р†Р В»Р ВµР Р…Р С‘Р Вµ Р С”Р В°РЎвЂљР В°Р В»Р С•Р С–Р В° РЎРѓР В±Р С•РЎР‚Р С•Р С”, Р Т‘Р С•Р В±Р В°Р Р†Р В»Р ВµР Р…Р С• Р С•Р С”Р Р…Р С• Р’В«Р В§РЎвЂљР С• Р Р…Р С•Р Р†Р С•Р С–Р С•Р’В» Р С—Р С•РЎРѓР В»Р Вµ Р С•Р В±Р Р…Р С•Р Р†Р В»Р ВµР Р…Р С‘РЎРЏ, Р В·Р В°РЎвЂ°Р С‘РЎвЂљР В° Р С•РЎвЂљ Р Т‘Р Р†Р С•Р в„–Р Р…Р С•Р С–Р С• Р В·Р В°Р С—РЎС“РЎРѓР С”Р В° Р С‘ Р С—РЎР‚Р ВµРЎР‚РЎвЂ№Р Р†Р В°Р Р…Р С‘РЎРЏ Р В°Р С”РЎвЂљР С‘Р Р†Р Р…Р С•Р в„– РЎРѓР В±Р С•РЎР‚Р С”Р С‘",
+    "pub_date":  "2027-01-02T13:26:56Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd0FTRGJVWjc1Qno5RzdnZEQ0dHNKaXFuRG1yZTZObGRVUkdsSzh6emQ0bHpnQlZLc2RnN3llTlFYNTQxUGMveWluYVVYNi9WdExXOVFGZjVEK3Y1SDh3alozVG5vc3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk2NDE2CWZpbGU6Rmx1eExhdW5jaF8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKSk1JZitWbThFK2doZmNkVGpjU001cWpia1Yrb3NONFBNRVF2SDJzdFRGcy9sUklQdndrVEZqaUdWdW56NER4QzNpZUpHaG9jRzJRTEVndHFlRVpsQ0E9PQo=",
+                                             "url":  "https://github.com/vlam1n-dev/fluxlaunch-modpacks/releases/download/launcher-v0.2.5/FluxLaunch_0.2.5_x64-setup.exe"
+                                         }
+                  }
 }

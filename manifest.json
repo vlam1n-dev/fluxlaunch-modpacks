@@ -1,12 +1,40 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T18:25:00Z",
+  "updatedAt": "2027-01-02T12:52:00Z",
+  "categories": [
+    {
+      "id": "survival",
+      "label": {
+        "ru": "Выживание",
+        "en": "Survival"
+      },
+      "subcategories": [
+        {
+          "id": "vanilla-plus",
+          "label": {
+            "ru": "Ванилла Plus",
+            "en": "Vanilla Plus"
+          }
+        },
+        {
+          "id": "vanilla",
+          "label": {
+            "ru": "Ванилла",
+            "en": "Vanilla"
+          }
+        }
+      ]
+    }
+  ],
   "modpacks": [
     {
       "id": "homestead",
       "name": "Homestead",
       "subtitle": "Уютное выживание · 1.20.1",
       "description": "Ручная сборка для уютного выживания, строительства и исследования от Tokimi и CozyStudios: сотни квестов, атмосферные биомы, обновлённые деревни, новые боссы, Create, Waystones, эмоции Emotecraft, декор и полная русская и английская локализация.",
+      "category": "survival",
+      "subcategory": "vanilla-plus",
+      "installCount": 13,
       "version": "2.0.4",
       "minecraftVersion": "1.20.1",
       "fabricLoaderVersion": "0.20.1",
@@ -31,6 +59,61 @@
         "Новое в 2.0.4: путевые камни Waystones для быстрого перемещения по миру и станция улучшения предметов Upgrader",
         "386 модов: Create, FTB Quests, Farmer's Delight, Emotecraft, голосовой чат, 30 ресурспаков и преднастроенные шейдеры",
         "Полная русская и английская локализация — автоматически подстраивается под язык лаунчера"
+      ],
+      "versionHistory": [
+        {
+          "version": "2.0.4",
+          "releasedAt": "2027-01-01",
+          "minecraftVersion": "1.20.1",
+          "changes": {
+            "ru": [
+              "Добавлены новые боссы и испытания из Boss Madness (Король песков, Жадность и уникальные арены)",
+              "Добавлен ChoiceTheorem's Overhauled Village — переработанные деревни и аванпосты для каждого биома",
+              "Добавлен End Remastered — приключенческий путь к порталу в Энд через сбор уникальных очей",
+              "Добавлены путевые камни Waystones для быстрого перемещения и станция улучшения предметов Upgrader"
+            ],
+            "en": [
+              "Added new boss encounters from Boss Madness (Sand King, Greed, and custom abilities)",
+              "Added ChoiceTheorem's Overhauled Village for redesigned biome villages and pillager outposts",
+              "Added End Remastered for an adventure-driven journey to activate the End portal",
+              "Added Waystones fast travel and the Upgrader item upgrade station"
+            ]
+          }
+        },
+        {
+          "version": "2.0.3",
+          "releasedAt": "2026-12-30",
+          "minecraftVersion": "1.20.1",
+          "changes": {
+            "ru": [
+              "Повышена стабильность загрузки всех 381 модификации и ускорен запуск клиента",
+              "Улучшена работа меню шейдеров Iris и сохранение пользовательских профилей Complementary + Euphoria",
+              "Обновлены базовые параметры графики и синхронизация языка с лаунчером"
+            ],
+            "en": [
+              "Improved startup stability and loading speed across all 381 mods",
+              "Fixed Iris shader menu switching and saving custom Complementary + Euphoria profiles",
+              "Refined default graphics presets and automatic language syncing"
+            ]
+          }
+        },
+        {
+          "version": "2.0.2",
+          "releasedAt": "2026-12-26",
+          "minecraftVersion": "1.20.1",
+          "changes": {
+            "ru": [
+              "Первый релиз Homestead в FluxLaunch на базе Minecraft 1.20.1 (Fabric)",
+              "381 мод: Create, FTB Quests, Farmer's Delight, Emotecraft (87 анимаций) и голосовой чат",
+              "Полная русская и английская локализация, 30 ресурспаков и 8 пресетов шейдеров"
+            ],
+            "en": [
+              "Initial Homestead release on FluxLaunch for Minecraft 1.20.1 (Fabric)",
+              "381 mods including Create, FTB Quests, Farmer's Delight, Emotecraft (87 animations), and Voice Chat",
+              "Full English & Russian localization, 30 resource packs, and 8 pre-tuned shader presets"
+            ]
+          }
+        }
       ],
       "locales": {
         "ru": {
@@ -115,6 +198,9 @@
       "name": "Ванильное выживание",
       "subtitle": "Реалистичный кооператив · 26.2",
       "description": "Сбалансированная бесплатная сборка для уютного выживания с друзьями: фотореалистичная графика, плавные анимации, физика блоков, живые деревни, смена времён года и голосовой чат.",
+      "category": "survival",
+      "subcategory": "vanilla",
+      "installCount": 7,
       "version": "1.0.1",
       "minecraftVersion": "26.2",
       "fabricLoaderVersion": "0.20.1",
@@ -138,6 +224,42 @@
         "Актуальная версия Minecraft 26.2 с высокой стабильностью FPS и 91 модом",
         "Фотореалистичные текстуры Patrix 32x и 11 готовых пресетов шейдеров",
         "Живые деревни, 4 времени года, реалистичная кулинария и голосовой чат"
+      ],
+      "versionHistory": [
+        {
+          "version": "1.0.1",
+          "releasedAt": "2026-12-30",
+          "minecraftVersion": "26.2",
+          "changes": {
+            "ru": [
+              "Улучшена стабильность FPS и скорость загрузки мира с 91 модом",
+              "Обновлена конфигурация шейдеров и сохранение пользовательских настроек графики",
+              "Оптимизирована работа клиента для кооперативной игры по сети"
+            ],
+            "en": [
+              "Improved frame pacing and world loading speed across all 91 mods",
+              "Refined shader presets and custom graphics settings persistence",
+              "Optimized client defaults for smooth multiplayer co-op"
+            ]
+          }
+        },
+        {
+          "version": "1.0.0",
+          "releasedAt": "2026-12-06",
+          "minecraftVersion": "26.2",
+          "changes": {
+            "ru": [
+              "Первый релиз «Ванильного выживания» для Minecraft 26.2",
+              "Фотореалистичные текстуры Patrix 32x, 22 ресурспака и 11 пресетов шейдеров",
+              "Живые деревни, смена 4 времён года, физика блоков и голосовой чат"
+            ],
+            "en": [
+              "Initial release of Vanilla Survival for Minecraft 26.2",
+              "Photorealistic Patrix 32x textures, 22 resource packs, and 11 shader presets",
+              "Lively villages, four seasons, block physics, and proximity voice chat"
+            ]
+          }
+        }
       ],
       "locales": {
         "ru": {
